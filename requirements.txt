@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+twilio
+langchain
+langchain-google-genai
+langchain-community
+faiss-cpu
+sentence-transformers
+streamlit
+pydantic
